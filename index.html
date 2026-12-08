@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- YouTube embeds need the page origin as referrer (otherwise: "Error 153") -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Interactive Video Learning</title>
+  <meta name="description" content="Interactive educational videos with timestamp-based knowledge checks.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232446d8'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23fff'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23f2581d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Interactive Video Learning, all lessons">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M12 9l11 7-11 7z" fill="#fff"/><circle cx="24" cy="24" r="5" fill="#f2581d" stroke="#fff" stroke-width="2"/></svg>
+      <span>Interactive Video Learning</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="library">Lessons</a>
+      <a href="#/new" data-nav="editor">Create lesson</a>
+      <button id="soundToggle" class="icon-btn" type="button" aria-pressed="true" title="Sound effects on/off"></button>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+
+    <!-- ============ LIBRARY ============ -->
+    <section id="view-library" class="view" hidden>
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-text">
+            <h1>Learn from videos that stop to check you understood</h1>
+            <p class="lead">Each lesson plays a YouTube video and pauses at key moments for a quick question. Get it right and the video carries on. Miss it and you get a hint and a chance to replay that part.</p>
+            <ol class="flow" aria-label="How a lesson works">
+              <li>Watch the video</li>
+              <li>It pauses at a checkpoint</li>
+              <li>Answer the question</li>
+              <li>Get feedback and resume</li>
+            </ol>
+            <div class="actions">
+              <a class="btn light" id="heroSample" href="#/watch/sample-photosynthesis">Try the sample lesson</a>
+              <a class="btn on-dark" href="#/new">Create a lesson</a>
+            </div>
+          </div>
+          <svg class="hero-art" viewBox="0 0 520 330" role="img" aria-label="A paused video with a multiple-choice question on top of it and a progress bar with checkpoint markers">
+            <defs>
+              <linearGradient id="hv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1757"/><stop offset="1" stop-color="#132a8c"/></linearGradient>
+              <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#37b878"/><stop offset="1" stop-color="#1d8a55"/></linearGradient>
+              <clipPath id="vclip"><rect x="10" y="10" width="490" height="290" rx="18"/></clipPath>
+            </defs>
+            <rect x="20" y="24" width="490" height="290" rx="18" fill="#06103f" opacity=".45"/>
+            <g clip-path="url(#vclip)">
+              <rect x="10" y="10" width="490" height="290" fill="url(#hv)"/>
+              <circle cx="420" cy="78" r="36" fill="#ffd166"/>
+              <circle cx="420" cy="78" r="52" fill="#ffd166" opacity=".18"/>
+              <path d="M10 214 C110 160 210 246 320 196 S460 168 500 186 V300 H10Z" fill="url(#hill)"/>
+              <path d="M10 250 C140 220 260 272 380 240 S480 236 500 244 V300 H10Z" fill="#167046" opacity=".8"/>
+              <rect x="10" y="10" width="490" height="290" fill="#050b2e" opacity=".35"/>
+              <rect x="34" y="268" width="442" height="8" rx="4" fill="#fff" opacity=".28"/>
+              <rect x="34" y="268" width="196" height="8" rx="4" fill="#fff"/>
+              <circle cx="112" cy="272" r="8" fill="#1fbf6a" stroke="#fff" stroke-width="3"/>
+              <circle cx="230" cy="272" r="10" fill="#f2581d" stroke="#fff" stroke-width="3"/>
+              <circle cx="336" cy="272" r="7" fill="#0f2170" stroke="#ff8a55" stroke-width="3"/>
+              <circle cx="428" cy="272" r="7" fill="#0f2170" stroke="#ff8a55" stroke-width="3"/>
+            </g>
+            <g transform="translate(118 44)">
+              <rect x="8" y="12" width="292" height="190" rx="16" fill="#030a30" opacity=".35"/>
+              <rect width="292" height="190" rx="16" fill="#fff"/>
+              <rect x="20" y="18" width="104" height="20" rx="10" fill="#ffe6da"/>
+              <rect x="30" y="25" width="84" height="6" rx="3" fill="#f2581d"/>
+              <rect x="20" y="52" width="226" height="11" rx="5.5" fill="#13162b"/>
+              <rect x="20" y="70" width="160" height="11" rx="5.5" fill="#13162b"/>
+              <rect x="20" y="96" width="252" height="34" rx="10" fill="#fff" stroke="#dde0ea" stroke-width="2"/>
+              <rect x="30" y="105" width="16" height="16" rx="5" fill="#eef0f6"/>
+              <rect x="56" y="109" width="120" height="8" rx="4" fill="#9aa0b8"/>
+              <rect x="20" y="138" width="252" height="34" rx="10" fill="#e6f5ec" stroke="#12804a" stroke-width="2"/>
+              <rect x="30" y="147" width="16" height="16" rx="5" fill="#12804a"/>
+              <rect x="56" y="151" width="136" height="8" rx="4" fill="#12804a"/>
+              <circle cx="250" cy="155" r="10" fill="#12804a"/>
+              <path d="M245 155l4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="wrap section">
+        <div class="section-head">
+          <h2>Lessons</h2>
+          <div class="actions">
+            <button id="restoreBtn" class="btn ghost" type="button" hidden>Restore sample lesson</button>
+            <label class="btn" for="importFile">Import lesson file</label>
+            <input type="file" id="importFile" accept="application/json,.json" class="visually-hidden">
+            <a class="btn primary" href="#/new">New lesson</a>
+          </div>
+        </div>
+        <div id="lessonGrid" class="lesson-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PLAYER ============ -->
+    <section id="view-player" class="view" hidden aria-labelledby="pTitle">
+      <div class="wrap player-layout">
+        <div class="stage-col">
+          <a class="back" href="#/">← All lessons</a>
+          <h1 id="pTitle" class="page-title"></h1>
+          <div class="stage" id="stage">
+            <div class="frame">
+              <div id="ytMount" class="mount"></div>
+              <div class="cover" id="cover">
+                <button id="startBtn" class="start-btn" type="button" disabled aria-describedby="coverSub">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+                  <span class="visually-hidden">Start lesson</span>
+                </button>
+                <p class="cover-title" id="coverTitle">Loading video…</p>
+                <p class="cover-sub" id="coverSub"></p>
+              </div>
+            </div>
+            <div class="quiz-layer" id="quizLayer" hidden></div>
+          </div>
+          <div class="track-wrap">
+            <div class="track" id="track" title="Click to jump within the video">
+              <div class="track-fill" id="trackFill"></div>
+              <div id="trackMarks"></div>
+            </div>
+            <div class="track-meta">
+              <span id="tNow" class="tnum">0:00</span>
+              <span id="cpCount" class="cp-count"></span>
+              <span id="tDur" class="tnum">0:00</span>
+            </div>
+          </div>
+        </div>
+        <aside class="route" aria-labelledby="routeHead">
+          <h2 id="routeHead">Checkpoints</h2>
+          <ol id="routeList" class="route-list"></ol>
+          <button id="finishBtn" class="btn primary block" type="button" hidden>See my results</button>
+          <div class="route-foot">
+            <p id="pDesc"></p>
+            <p id="pCredit" class="muted small"></p>
+            <a id="pSource" class="small" target="_blank" rel="noopener">Open on YouTube ↗</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section id="view-results" class="view" hidden aria-labelledby="rTitle">
+      <div class="results-band">
+        <div class="wrap results-head">
+          <div class="ring" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52"/><circle class="ring-fg" id="rArc" cx="60" cy="60" r="52"/></svg>
+            <div class="ring-num"><strong id="rScore">0%</strong><span>first-try score</span></div>
+          </div>
+          <div class="results-text">
+            <p class="kicker">Lesson complete</p>
+            <h1 id="rTitle"></h1>
+            <p id="rMsg" class="lead"></p>
+            <div class="actions">
+              <a id="rRetry" class="btn light" href="#/">Watch again</a>
+              <a class="btn on-dark" href="#/">All lessons</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wrap section">
+        <dl class="stats" id="rStats"></dl>
+        <h2>Question review</h2>
+        <ol class="review" id="rList"></ol>
+      </div>
+      <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- ============ EDITOR ============ -->
+    <section id="view-editor" class="view" hidden aria-labelledby="eHeading">
+      <div class="wrap">
+        <div class="ed-head">
+          <div>
+            <a class="back" href="#/">← All lessons</a>
+            <h1 id="eHeading" class="page-title">Create a lesson</h1>
+            <p id="eDirty" class="dirty" hidden>Unsaved changes</p>
+          </div>
+          <div class="actions">
+            <button id="eExport" class="btn" type="button">Export file</button>
+            <button id="ePreview" class="btn" type="button">Save and preview</button>
+            <button id="eSave" class="btn primary" type="button">Save lesson</button>
+          </div>
+        </div>
+
+        <div class="ed-layout">
+          <div class="ed-side">
+            <div class="card">
+              <label class="fld">Lesson title
+                <input type="text" id="eTitle" maxlength="120" placeholder="e.g. How vaccines train the immune system">
+              </label>
+              <label class="fld">Short description
+                <textarea id="eDesc" rows="2" maxlength="300" placeholder="What will learners get out of this video?"></textarea>
+              </label>
+              <label class="fld" for="eUrl">YouTube link</label>
+              <div class="url-row">
+                <input type="url" id="eUrl" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off" aria-describedby="eUrlHint">
+                <button id="eLoad" class="btn" type="button">Load</button>
+              </div>
+              <p class="hint" id="eUrlHint">Paste a watch, share (youtu.be) or embed link. A direct .mp4 link also works.</p>
+            </div>
+
+            <div class="card ed-preview">
+              <div class="stage small">
+                <div class="frame">
+                  <div id="edMount" class="mount"></div>
+                  <div class="frame-empty" id="edEmpty">Load a video to place questions on its timeline.</div>
+                </div>
+              </div>
+              <div class="track sm" id="edTrack" title="Click to jump within the video">
+                <div class="track-fill" id="edFill"></div>
+                <div id="edMarks"></div>
+              </div>
+              <div class="ed-now">
+                <span>Video time <strong id="edNow" class="tnum">0:00</strong></span>
+                <button id="eAddAt" class="btn primary sm" type="button" disabled>+ Question at this moment</button>
+              </div>
+              <p class="hint">Pause where a concept has just been explained, then add a question there. Orange dots on the bar are your checkpoints.</p>
+            </div>
+          </div>
+
+          <div class="ed-main">
+            <div class="section-head">
+              <h2>Questions <span id="eCount" class="count"></span></h2>
+              <button id="eAdd" class="btn sm" type="button">+ Add question</button>
+            </div>
+            <div id="eErrors" class="error-box" role="alert" hidden></div>
+            <ol id="qList" class="q-list"></ol>
+            <div id="qEmpty" class="empty">
+              <p><strong>No questions yet.</strong></p>
+              <p class="muted">Play the video on the left, pause after an important idea, and press “+ Question at this moment”. You can also add a question and type its time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="dlg" class="dlg" aria-labelledby="dlgTitle">
+    <form method="dialog">
+      <h2 id="dlgTitle"></h2>
+      <p id="dlgMsg"></p>
+      <div class="actions">
+        <button value="cancel" class="btn">Cancel</button>
+        <button value="ok" id="dlgOk" class="btn primary">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/sample-lessons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/learner.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

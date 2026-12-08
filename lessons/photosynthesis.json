@@ -1,0 +1,119 @@
+{
+  "format": "interactive-video-lesson",
+  "version": 1,
+  "id": "sample-photosynthesis",
+  "title": "The simple story of photosynthesis and food",
+  "description": "Follow carbon, hydrogen and oxygen from the air and soil into the food on your plate, and back out again.",
+  "credit": "Video: TED-Ed, lesson by Amanda Ooten",
+  "video": {
+    "type": "youtube",
+    "id": "eo5XndJaz-Y"
+  },
+  "duration": 241,
+  "questions": [
+    {
+      "id": "q-elements",
+      "time": 28,
+      "type": "mcq",
+      "prompt": "Carbohydrates are built from atoms of which three elements?",
+      "image": "",
+      "imageAlt": "",
+      "options": [
+        "Carbon, nitrogen and oxygen",
+        "Hydrogen, oxygen and nitrogen",
+        "Carbon, hydrogen and oxygen",
+        "Carbon, hydrogen and phosphorus"
+      ],
+      "answer": 2,
+      "hint": "Listen again to what carbohydrates contain. It comes right after the fact about how much of our food is carbohydrate.",
+      "explanation": "Carbohydrates make up about 60% of the food we eat, and they are made of carbon, hydrogen and oxygen. The rest of the video follows where each of those atoms comes from.",
+      "replayFrom": 12
+    },
+    {
+      "id": "q-stomata",
+      "time": 56,
+      "type": "mcq",
+      "prompt": "The tiny pores on a leaf are called stomata. What does a plant take in through them to get the carbon it needs?",
+      "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20480%20270%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3Cpattern%20id%3D%22cells%22%20width%3D%2284%22%20height%3D%2252%22%20patternUnits%3D%22userSpaceOnUse%22%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2278%22%20height%3D%2220%22%20rx%3D%2210%22%20fill%3D%22%23e3f3d6%22%20stroke%3D%22%23aed795%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%22-39%22%20y%3D%2229%22%20width%3D%2278%22%20height%3D%2220%22%20rx%3D%2210%22%20fill%3D%22%23e3f3d6%22%20stroke%3D%22%23aed795%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2245%22%20y%3D%2229%22%20width%3D%2278%22%20height%3D%2220%22%20rx%3D%2210%22%20fill%3D%22%23e3f3d6%22%20stroke%3D%22%23aed795%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3C%2Fpattern%3E%0A%20%20%20%20%3Cg%20id%3D%22stoma%22%3E%0A%20%20%20%20%20%20%3Cellipse%20rx%3D%2252%22%20ry%3D%2240%22%20fill%3D%22%23d6edc6%22%20stroke%3D%22%23aed795%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M0%20-32%20C-44%20-32%20-44%2032%200%2032%20C-11%2019%20-11%20-19%200%20-32Z%22%20fill%3D%22%2386c96f%22%20stroke%3D%22%233f8a32%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M0%20-32%20C44%20-32%2044%2032%200%2032%20C11%2019%2011%20-19%200%20-32Z%22%20fill%3D%22%2386c96f%22%20stroke%3D%22%233f8a32%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%3Cellipse%20rx%3D%225.5%22%20ry%3D%2221%22%20fill%3D%22%231f3d18%22%2F%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%22-21%22%20cy%3D%22-10%22%20r%3D%224.5%22%20fill%3D%22%233f8a32%22%2F%3E%3Ccircle%20cx%3D%22-23%22%20cy%3D%227%22%20r%3D%224.5%22%20fill%3D%22%233f8a32%22%2F%3E%3Ccircle%20cx%3D%22-15%22%20cy%3D%2220%22%20r%3D%223.5%22%20fill%3D%22%233f8a32%22%2F%3E%0A%20%20%20%20%20%20%3Ccircle%20cx%3D%2221%22%20cy%3D%22-9%22%20r%3D%224.5%22%20fill%3D%22%233f8a32%22%2F%3E%3Ccircle%20cx%3D%2223%22%20cy%3D%228%22%20r%3D%224.5%22%20fill%3D%22%233f8a32%22%2F%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%22-21%22%20r%3D%223.5%22%20fill%3D%22%233f8a32%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%23cfe9bd%22%2F%3E%0A%20%20%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22url(%23cells)%22%2F%3E%0A%20%20%3Cuse%20href%3D%22%23stoma%22%20transform%3D%22translate(150%20118)%20rotate(-18)%22%2F%3E%0A%20%20%3Cuse%20href%3D%22%23stoma%22%20transform%3D%22translate(345%20150)%20rotate(22)%20scale(1.1)%22%2F%3E%0A%20%20%3Crect%20x%3D%2214%22%20y%3D%22228%22%20width%3D%22236%22%20height%3D%2230%22%20rx%3D%2215%22%20fill%3D%22%23ffffff%22%20opacity%3D%22.92%22%2F%3E%0A%20%20%3Ctext%20x%3D%2232%22%20y%3D%22248%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20fill%3D%22%232f5d22%22%3ELeaf%20surface%2C%20magnified%3C%2Ftext%3E%0A%3C%2Fsvg%3E",
+      "imageAlt": "Magnified leaf surface showing two stomata: pairs of bean-shaped guard cells around a small dark pore.",
+      "options": [
+        "Water from the soil",
+        "Minerals from rainwater",
+        "Oxygen from the air",
+        "Carbon dioxide from the air"
+      ],
+      "answer": 3,
+      "hint": "Rewatch how the plant collects its carbon atoms, and notice that water gets in a different way.",
+      "explanation": "Carbon dioxide from the air enters through the stomata. Water, which supplies the hydrogen and oxygen, comes up through the roots instead.",
+      "replayFrom": 32
+    },
+    {
+      "id": "q-glucose",
+      "time": 116,
+      "type": "tf",
+      "prompt": "True or false: the first carbohydrate a plant makes during photosynthesis is starch.",
+      "image": "",
+      "imageAlt": "",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "hint": "Listen for the name of the simple carbohydrate the chloroplast builds.",
+      "explanation": "False. Photosynthesis first makes glucose, a simple sugar (C₆H₁₂O₆). The plant can then turn glucose into bigger carbohydrates such as cellulose and starch.",
+      "replayFrom": 98
+    },
+    {
+      "id": "q-cellulose",
+      "time": 141,
+      "type": "mcq",
+      "prompt": "What does a plant use cellulose for?",
+      "image": "",
+      "imageAlt": "",
+      "options": [
+        "Storing energy for later",
+        "Keeping itself strong",
+        "Absorbing sunlight",
+        "Taking in carbon dioxide"
+      ],
+      "answer": 1,
+      "hint": "Two carbohydrates are compared here. Listen for which one gives the plant its structure and which one stores energy.",
+      "explanation": "Cellulose keeps the plant strong. In our diet we call it fiber. Starch is the carbohydrate that stores energy.",
+      "replayFrom": 118
+    },
+    {
+      "id": "q-atp",
+      "time": 170,
+      "type": "mcq",
+      "prompt": "Once you have digested a carbohydrate meal, which part of your cells turns the glucose into ATP?",
+      "image": "",
+      "imageAlt": "",
+      "options": [
+        "Mitochondria",
+        "Chloroplasts",
+        "The nucleus",
+        "Stomata"
+      ],
+      "answer": 0,
+      "hint": "Rewatch what happens to glucose once it is inside your cells.",
+      "explanation": "Mitochondria break glucose down into ATP, the energy molecule that powers the work your cells do.",
+      "replayFrom": 148
+    },
+    {
+      "id": "q-oxygen",
+      "time": 231,
+      "type": "tf",
+      "prompt": "True or false: the oxygen we breathe in helps our mitochondria break down the carbohydrates we eat.",
+      "image": "",
+      "imageAlt": "",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "hint": "Rewatch the last part of the video, about the gas that plants give off and we breathe in.",
+      "explanation": "True. Plants release oxygen during photosynthesis, and our mitochondria use it to break glucose down into ATP. Plants have mitochondria too, and do the same with the glucose they make.",
+      "replayFrom": 202
+    }
+  ]
+}
